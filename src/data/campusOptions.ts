@@ -1,0 +1,125 @@
+import type { CampusVenue, ChangeLogEntry } from '../types';
+
+export const COLLEGE_DEPARTMENTS = [
+  'BCA',
+  'BSc Computer Science',
+  'MCA',
+  'MSc IT',
+  'B.Tech / Engineering',
+  'BBA',
+  'B.Com',
+  'MBA',
+  'BA / Humanities',
+  'BSc Science',
+  'Electronics & Robotics',
+  'Design & Media',
+  'Sports & Athletics',
+  'Training & Placement Cell',
+  'Other',
+] as const;
+
+export const SEED_VENUES: CampusVenue[] = [
+  {
+    id: 'venue-main-auditorium',
+    name: 'Main Auditorium',
+    capacity: '450 seats',
+    type: 'Indoor Stage',
+    facilities: 'Projector · Dolby PA · AC · Wi-Fi',
+  },
+  {
+    id: 'venue-auditorium-annex',
+    name: 'Auditorium Annex',
+    capacity: '220 seats',
+    type: 'LAN / Hall',
+    facilities: 'Wired LAN · Big Screen · Stage',
+  },
+  {
+    id: 'venue-exhibition-hall',
+    name: 'Exhibition Hall',
+    capacity: '400 visitors',
+    type: 'Expo Pavilion',
+    facilities: 'Booth Grids · Power Strips · Display Lighting',
+  },
+  {
+    id: 'venue-sports-ground',
+    name: 'University Sports Ground',
+    capacity: '1,200 spectators',
+    type: 'Outdoor Field',
+    facilities: 'Cricket Pitch · 400m Track · First-Aid Tent',
+  },
+  {
+    id: 'venue-cs-lab-1',
+    name: 'CS Lab 1',
+    capacity: '90 systems',
+    type: 'Computer Lab',
+    facilities: 'Fiber Wi-Fi · Power Rails · AC',
+  },
+  {
+    id: 'venue-cs-lab-2',
+    name: 'CS Lab 2',
+    capacity: '85 systems',
+    type: 'Computer Lab',
+    facilities: 'Figma/Dev Ready · Fiber Wi-Fi',
+  },
+  {
+    id: 'venue-seminar-hall-a',
+    name: 'Seminar Hall A',
+    capacity: '140 seats',
+    type: 'Seminar Hall',
+    facilities: 'Smart Board · Wireless Mic · AC',
+  },
+  {
+    id: 'venue-seminar-hall-b',
+    name: 'Seminar Hall B',
+    capacity: '160 seats',
+    type: 'Seminar Hall',
+    facilities: 'Podium Mic · Projector · AC',
+  },
+  {
+    id: 'venue-mini-auditorium',
+    name: 'Mini Auditorium',
+    capacity: '180 seats',
+    type: 'Backup Stage',
+    facilities: 'Acoustic Panels · PA System · AC',
+  },
+  {
+    id: 'venue-open-ground',
+    name: 'Open Ground',
+    capacity: '900 standing',
+    type: 'Outdoor Arena',
+    facilities: 'Main Stage · Floodlights · Food Zone',
+  },
+  {
+    id: 'venue-main-quadrangle',
+    name: 'Main Quadrangle',
+    capacity: '500 standing',
+    type: 'Open Courtyard',
+    facilities: 'Safety Enclosure · Generator Backup',
+  },
+  {
+    id: 'venue-innovation-hub',
+    name: 'Innovation Hub',
+    capacity: '100 seats',
+    type: 'Maker Space',
+    facilities: 'Pitch Deck TV · Breakout Tables · Wi-Fi',
+  },
+];
+
+export const SEED_CHANGE_LOGS: ChangeLogEntry[] = [
+  {
+    id: 'log-seed-1',
+    timestamp: new Date(Date.now() - 45 * 60 * 1000).toISOString(),
+    action: 'approved',
+    title: 'Event approved for registration',
+    detail: 'CodeSprint 24H Hackathon is approved and open at Main Auditorium (18 Feb 2026).',
+    eventId: 'evt-codesprint-2026',
+  },
+  {
+    id: 'log-seed-2',
+    timestamp: new Date(Date.now() - 120 * 60 * 1000).toISOString(),
+    action: 'edited',
+    title: 'Venue facilities updated',
+    detail: 'CS Lab 2 equipped with Figma/Dev workstations and fiber Wi-Fi for UI/UX Design Bootcamp.',
+    eventId: 'evt-uiux-bootcamp-2026',
+  },
+];

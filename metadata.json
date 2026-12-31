@@ -1,0 +1,6 @@
+{
+  "name": "Eventora AI",
+  "description": "AI Event Management Assistant for colleges and universities featuring venue conflict detection, fest planning, content generation, crisis response, and a student helpdesk assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
